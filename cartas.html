@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14233d">
+  <title data-en="Christmas letter | Manilva Christmas Village">Carta navideña | Poblado Navideño de Manilva</title>
+  <meta name="description" content="Escribe tu carta a Papá Noel o a los Reyes Magos desde el Poblado Navideño de Manilva. Descárgala para guardarla o entregarla en mano.">
+  <link rel="icon" type="image/png" href="img/favicon-64.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css?v=20261204-ajuste-carteles">
+</head>
+<body>
+<a class="saltar" href="#contenido" data-en="Skip to content">Saltar al contenido</a>
+<header>
+  <a class="logo" href="index.html"><img src="img/logos/ayuntamiento-manilva.png" alt="" width="45" height="45"><span class="marca"><span data-en="Christmas Village">Poblado Navideño</span><small data-en="of Manilva">de Manilva</small></span></a>
+  <button id="btn-menu" aria-label="Menú" aria-controls="menu" aria-expanded="false">☰</button>
+  <nav id="menu">
+    <a href="index.html" data-en="Home">Inicio</a>
+    <a href="programa.html" data-en="Programme">Programa</a>
+    <a href="mas-navidad.html" data-en="More Christmas">Más Navidad</a>
+    <a href="atracciones.html" data-en="Attractions">Atracciones</a>
+    <a href="empresas.html" data-en="Businesses">Empresas</a>
+    <a href="galeria.html" data-en="Gallery">Galería</a>
+    <a href="cultura.html" data-en="Culture">Cultura</a>
+    <a href="concursos.html" data-en="Contests">Concursos</a>
+    <a href="cartas.html" class="activo" aria-current="page" data-en="Christmas letter">Carta navideña</a>
+    <a href="informacion.html" data-en="Info">Información</a>
+    <select id="btn-idioma" aria-label="Idioma / Language"><option value="es">ES</option><option value="en">EN</option><option value="fr">FR</option><option value="de">DE</option></select>
+  </nav>
+</header>
+<main id="contenido">
+  <h1 data-en="Christmas letter">Carta navideña</h1>
+  <p class="aviso" data-en="Who would you like to write to? Open one of the two choices, write your letter on the template and download it when you are ready.">¿A quién quieres enviar tu carta? Despliega una de las dos opciones, escribe sobre la plantilla y descarga tu carta cuando esté lista.</p>
+
+  <section class="cartas-opciones" aria-label="Elige a quién escribir" data-en-aria-label="Choose who to write to">
+    <details class="carta-opcion" id="opcion-papa-noel">
+      <summary>
+        <img class="carta-banner" src="img/cartas/cabecera-papa-noel.webp" width="1080" height="660" alt="Trineo de Papá Noel cruzando el cielo nocturno" data-en="Santa Claus's sleigh crossing the night sky" loading="lazy">
+        <span class="carta-resumen-texto"><b data-en="I want to write to Santa Claus">Quiero escribir a Papá Noel</b><small data-en="Open to write your letter">Despliega para escribir tu carta</small></span>
+        <span class="carta-chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="carta-contenido">
+        <p data-en="Write your message in the letter below. Your text will appear on the original template.">Escribe tu mensaje en la carta de abajo. El texto aparecerá sobre la plantilla original.</p>
+        <div class="carta-lienzo carta-noel" data-letter-preview="santa">
+          <img class="carta-plantilla" src="img/cartas/plantilla-papa-noel.webp" width="896" height="1200" alt="Plantilla de carta a Papá Noel" data-en="Letter template for Santa Claus">
+          <textarea id="texto-papa-noel" class="carta-texto" maxlength="650" aria-label="Texto de la carta a Papá Noel" data-en-aria-label="Text of your letter to Santa Claus" data-text-entry="santa" placeholder="Querido Papá Noel..." data-en-placeholder="Dear Santa Claus..."></textarea>
+          <input id="firma-papa-noel" class="carta-firma" type="text" maxlength="30" aria-label="Tu nombre o firma" data-en-aria-label="Your name or signature" placeholder="Tu nombre" data-signature="santa" data-en-placeholder="Your name">
+        </div>
+        <div class="carta-contador"><span data-en="Your letter">Tu carta</span>: <output data-counter="santa">0</output>/650 <span data-en="characters">caracteres</span></div>
+        <div class="acciones carta-acciones">
+          <button type="button" class="boton verde" data-send="santa" data-en="Send letter">Enviar carta</button>
+          <button type="button" class="boton carta-descargar" data-download="santa" data-en="Download letter (PNG)">Descargar carta (PNG)</button>
+        </div>
+        <p class="carta-estado" data-status="santa" role="status" aria-live="polite" hidden></p>
+      </div>
+    </details>
+
+    <details class="carta-opcion" id="opcion-reyes-magos">
+      <summary>
+        <img class="carta-banner" src="img/cartas/cabecera-reyes-magos.webp" width="1329" height="784" alt="Los tres Reyes Magos siguiendo la estrella de Belén" data-en="The Three Wise Men following the Star of Bethlehem" loading="lazy">
+        <span class="carta-resumen-texto"><b data-en="I want to write to the Three Wise Men">Quiero escribir a los Reyes Magos</b><small data-en="Open to write your letter">Despliega para escribir tu carta</small></span>
+        <span class="carta-chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="carta-contenido">
+        <p data-en="Write your message in the letter below. Your text will appear on the original template.">Escribe tu mensaje en la carta de abajo. El texto aparecerá sobre la plantilla original.</p>
+        <div class="carta-lienzo carta-reyes" data-letter-preview="magi">
+          <img class="carta-plantilla" src="img/cartas/plantilla-reyes-magos.webp" width="864" height="1222" alt="Plantilla de carta a los Reyes Magos" data-en="Letter template for the Three Wise Men">
+          <textarea id="texto-reyes" class="carta-texto" maxlength="650" aria-label="Texto de la carta a los Reyes Magos" data-en-aria-label="Text of your letter to the Three Wise Men" data-text-entry="magi" placeholder="Queridos Reyes Magos..." data-en-placeholder="Dear Three Wise Men..."></textarea>
+          <input id="firma-reyes" class="carta-firma" type="text" maxlength="30" aria-label="Tu nombre o firma" data-en-aria-label="Your name or signature" placeholder="Tu nombre" data-signature="magi" data-en-placeholder="Your name">
+        </div>
+        <div class="carta-contador"><span data-en="Your letter">Tu carta</span>: <output data-counter="magi">0</output>/650 <span data-en="characters">caracteres</span></div>
+        <div class="acciones carta-acciones">
+          <button type="button" class="boton verde" data-send="magi" data-en="Send letter">Enviar carta</button>
+          <button type="button" class="boton carta-descargar" data-download="magi" data-en="Download letter (PNG)">Descargar carta (PNG)</button>
+        </div>
+        <p class="carta-estado" data-status="magi" role="status" aria-live="polite" hidden></p>
+      </div>
+    </details>
+  </section>
+</main>
+<footer>
+  <div class="logos-pie">
+    <a href="https://manilva.es/" target="_blank" rel="noopener"><img src="img/logos/concejalia-cultura.jpg" alt="Logotipo de la Concejalía de Cultura del Ayuntamiento de Manilva" data-en="Logo of the Culture Department of Manilva Town Council" loading="lazy"></a>
+    <a href="https://manilva.es/" target="_blank" rel="noopener"><img src="img/logos/ayuntamiento-manilva.png" alt="Escudo de la Villa de Manilva" data-en="Coat of arms of the Villa de Manilva" loading="lazy"></a>
+    <img class="logo-programa" src="img/logos/manilva-formacion-digital.png" width="108" height="108" alt="Logotipo «Manilva con la formación digital &lt;30»: conectando talento, construyendo futuro" data-en="Logo “Manilva with digital training &lt;30”: connecting talent, building the future" loading="lazy">
+  </div>
+  <p><span data-en="© 2026 Manilva Christmas Village · Culture Department, Manilva Town Council">© 2026 Poblado Navideño de Manilva · Concejalía de Cultura, Ayuntamiento de Manilva</span></p>
+  <p><span data-en="Information from">Información de</span>
+  <a href="https://manilva.es/" target="_blank" rel="noopener">Ayuntamiento de Manilva</a> ·
+  <a href="https://www.rtvmanilva.com/" target="_blank" rel="noopener">RTV Manilva</a></p>
+</footer>
+<script src="js/idiomas.js"></script>
+<script src="js/main.js"></script>
+<script src="js/cartas.js"></script>
+</body>
+</html>
